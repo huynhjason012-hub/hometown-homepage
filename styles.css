@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* hero section  */
+
+.hero-section { 
+    background-image: url("images/torshov.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#hero-title {
+    color:white;
+    background-color: #1D3557;
+    border-radius: 10px;
+    margin: 0 auto;
+    text-align: center;
+    width: 225px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 32px;
+    padding: 5px 10px 5px 10px; 
+}
+
+#hero-subtitle {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:18.72px;
+    text-align: center;
+    margin: 10px auto;
+    background-color: #457B9D;
+    border-radius: 10px;
+    width: 412px;
+    height: 52px;
+    font-weight: 500;
+    padding: 5px 10px 5px 10px;
+}
+
+
+
+/* activities section */
+.activities-section{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #F1FAEE;
+}
+
+#activities-title {
+    padding-top: 39px;
+    padding-bottom: 39px;
+    font-family: "apple garamond", sans-serif;
+    font-size: 30px;
+    font-style: italic;
+}
+
+
+.sections3 {
+    display: flex;
+    flex-direction: row;
+    gap:100px;
+}
+
+.theatre-section {
+    display:flex;
+    flex-direction: column;
+    width: 200px;
+    text-align: center;
+}
+
+#theatre-img, #park-img, #sports-img {
+    border-radius: 50%;
+    width: 150px;
+    margin: 0 auto;
+}
+
+#theatre-title, #park-title, #sports-title {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1D3557;
+}
+
+#theatre-para, #park-para, #sports-para {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1D3557;
+    margin-bottom: 40px;
+}
+
+.park-section {
+    display:flex;
+    flex-direction: column;
+    width: 200px;
+    text-align: center;
+}
+
+.sports-section {
+    display:flex;
+    flex-direction: column;
+    width: 200px;
+    text-align: center;
+}
+
+/* guide section */
+
+.guide-background {
+    background-color: rgb(238, 255, 255);
+    padding: 30px;
+}
+
+.guide-section{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: #A8DADC;
+    border-radius: 15px;
+    width: 435px;
+    height: 250px;
+    margin: 0 auto;
+    border-bottom: 10px solid #1D3557;
+ 
+ 
+}
+
+#per-img {
+    width:150px;
+    border-radius: 15px;
+}
+
+#guide-para {
+    margin: 20px 0;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+    
+#guide-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 189px;
+    margin: 30px;
+    color: #1D3557;
+}
+
+#guide-title {
+    font-family: "sf pro", sans-serif;
+    font-size: 27px;
+}
+
+#guide-name {
+    font-family: "apple garamond", serif;
+    font-size: 15px; 
+    font-style: italic;
+}
+
